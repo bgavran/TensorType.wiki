@@ -2,10 +2,15 @@ Welcome to the TensorType wiki!
 
 For now a collection of useful resources:
 
-* [PyTorch internals](https://blog.ezyang.com/2019/05/pytorch-internals/)
-* [Einstein summation in numpy](https://blog.ezyang.com/2019/05/pytorch-internals/)
+### Strided tensor representation
 * [as_strided and sum are all you need](https://jott.live/markdown/as_strided)
 * [Demystifying Pytorch's Strides Format](https://martinlwx.github.io/en/how-to-reprensent-a-tensor-or-ndarray/)
+* [You could have invented CuTe hierarchical layout](https://blog.ezyang.com/2025/08/you-could-have-invented-cute-hierarchical-layout-but-maybe-not-the-rest-of-it/)
 * [Categorical Foundations for CuTe Layouts](https://research.colfax-intl.com/categorical-foundations-for-cute-layouts/)
+
+### Misc
+* [PyTorch internals](https://blog.ezyang.com/2019/05/pytorch-internals/)
+* [Einstein summation in numpy](https://blog.ezyang.com/2019/05/pytorch-internals/)
 * [How to Think About GPUs](https://jax-ml.github.io/scaling-book/gpus/)
 * [XLA architecture](https://openxla.org/xla/architecture)
+* [How to draw high-dimensional tensors](https://blog.ezyang.com/2025/10/draw-high-dimensional-tensors-as-a-matrix-of-matrices/)
