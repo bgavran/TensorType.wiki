@@ -14,3 +14,4 @@ For now a collection of useful resources:
 * [How to Think About GPUs](https://jax-ml.github.io/scaling-book/gpus/)
 * [XLA architecture](https://openxla.org/xla/architecture)
 * [How to draw high-dimensional tensors](https://blog.ezyang.com/2025/10/draw-high-dimensional-tensors-as-a-matrix-of-matrices/)
+* [Slicing Is All You Need: Towards A Universal One-Sided Algorithm for Distributed Matrix Multiplication](https://arxiv.org/abs/2510.08874)
