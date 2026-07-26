@@ -16,3 +16,4 @@ For now a collection of useful resources:
 * [How to draw high-dimensional tensors](https://blog.ezyang.com/2025/10/draw-high-dimensional-tensors-as-a-matrix-of-matrices/)
 * [Slicing Is All You Need: Towards A Universal One-Sided Algorithm for Distributed Matrix Multiplication](https://arxiv.org/abs/2510.08874)
 * [Modular GPU Programming with Typed Perspectives](https://arxiv.org/abs/2511.11939)
+* [einsum for graph algorithms](https://arxiv.org/abs/2404.11591)
