@@ -18,3 +18,4 @@ For now a collection of useful resources:
 * [Modular GPU Programming with Typed Perspectives](https://arxiv.org/abs/2511.11939)
 * [einsum for graph algorithms](https://arxiv.org/abs/2404.11591)
 * [Tensor Seeks Layout: Formalizing Layout Selection for ML Compilers](https://arxiv.org/abs/2608.21555)
+* [A Simplified Layout Algebra for GPU Kernels](https://arxiv.org/abs/2610.13679)
